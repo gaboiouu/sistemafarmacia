@@ -8,8 +8,8 @@ backend/.env
 *.log
 
 # VSCode settings
-.vscode/
 
 # Sistema
 .DS_Store
-.env
+config.bat
+node_modules
